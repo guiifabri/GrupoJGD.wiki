@@ -1,5 +1,3 @@
-[Software de Gestão.pdf](https://github.com/guiifabri/GrupoJGD/files/12402369/Software.de.Gestao.pdf)
-
 Nosso grupo resolveu que na demanda de desenvolvimento de software que  faríamos seria um software de gestão de restaurantes via aplicativo. A demanda surge da crescente necessidade de aprimorar a experiência gastronômica dos usuários, proporcionando uma plataforma intuitiva e eficiente para explorar restaurantes, fazer pedidos e realizar pagamentos de forma conveniente. Além disso, a demanda busca abordar a falta de uma solução abrangente que reúna informações, avaliações e opções de entrega de alimentos de forma integrada.
 O mercado gastronômico está em constante evolução, com uma demanda crescente por soluções tecnológicas que facilitem o acesso à comida de qualidade. este aplicativo surge como resposta a essa demanda, buscando proporcionar conveniência, escolhas informadas e uma experiência satisfatória aos usuários.
 O aplicativo será uma plataforma abrangente para descobrir, explorar e encomendar alimentos de restaurantes locais e populares. Ele permitirá aos usuários pesquisaram restaurantes por tipo de cozinha, visualizar menus, avaliações e preços, fazer pedidos personalizados, acompanhar a entrega em tempo real e efetuar pagamentos online.
@@ -17,3 +15,6 @@ Avaliação de Riscos
 3-Desenvolvimento Complexo: A complexidade do desenvolvimento pode levar a atrasos e custos adicionais.
 4-Concorrência: A concorrência de outros aplicativos de entrega de alimentos pode impactar a penetração no mercado.
 Em resumo, o aplicativo busca satisfazer a demanda crescente por conveniência e escolhas informadas no setor gastronômico, oferecendo uma solução de software que atenda aos critérios de qualidade e minimize os riscos associados ao desenvolvimento, à entrega e à operação.
+
+
+[Software de Gestão.pdf](https://github.com/guiifabri/GrupoJGD/files/12402369/Software.de.Gestao.pdf)
