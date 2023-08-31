@@ -18,3 +18,8 @@ Em resumo, o aplicativo busca satisfazer a demanda crescente por conveniência e
 
 
 [Software de Gestão.pdf](https://github.com/guiifabri/GrupoJGD/files/12402369/Software.de.Gestao.pdf)
+
+Nome e TIA dos integrantes:
+Guilherme Fabri - 32220863
+João Paulo - 32216823
+Domingos Melo - 32247291
