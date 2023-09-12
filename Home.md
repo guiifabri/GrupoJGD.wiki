@@ -17,7 +17,7 @@ Os critérios de qualidade incluem:
 4-Concorrência: A concorrência de outros aplicativos de entrega de alimentos pode impactar a penetração no mercado.
 Em resumo, o aplicativo busca satisfazer a demanda crescente por conveniência e escolhas informadas no setor gastronômico, oferecendo uma solução de software que atenda aos critérios de qualidade e minimize os riscos associados ao desenvolvimento, à entrega e à operação.
 
-[Diagra de caso de uso  drawio](https://github.com/guiifabri/GrupoJGD/assets/111437869/e98e34d8-adc9-4a0c-b1c7-3b8969dc44e4)
+[Diagrama sem nome drawio](https://github.com/guiifabri/GrupoJGD/assets/111437869/0726e010-3378-43b4-95c3-53dbec9b56e4)
 
 [contxto.docx](https://github.com/guiifabri/GrupoJGD/files/12590927/contxto.docx)
 
