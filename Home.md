@@ -2,7 +2,8 @@ Nosso grupo resolveu que na demanda de desenvolvimento de software que  faríamo
 O mercado gastronômico está em constante evolução, com uma demanda crescente por soluções tecnológicas que facilitem o acesso à comida de qualidade. este aplicativo surge como resposta a essa demanda, buscando proporcionar conveniência, escolhas informadas e uma experiência satisfatória aos usuários.
 O aplicativo será uma plataforma abrangente para descobrir, explorar e encomendar alimentos de restaurantes locais e populares. Ele permitirá aos usuários pesquisaram restaurantes por tipo de cozinha, visualizar menus, avaliações e preços, fazer pedidos personalizados, acompanhar a entrega em tempo real e efetuar pagamentos online.
 Os clientes principais serão os restaurantes parceiros, que terão a oportunidade de expandir sua presença online e atingir um público mais amplo. Os usuários finais serão os consumidores que desejam pedir comida de forma prática. Além disso, entregadores estarão envolvidos no processo de entrega dos pedidos.
-Principais Critérios de Qualidade
+
+**Principais Critérios de Qualidade**
 Os critérios de qualidade incluem:
 1-Usabilidade Intuitiva: O aplicativo deve ser fácil de usar, permitindo aos usuários navegarem pelos menus, fazer pedidos e pagar de forma rápida e intuitiva.
 2-Estabilidade e Confiabilidade: O aplicativo deve funcionar de forma confiável, com pouca ou nenhuma interrupção do serviço.
@@ -16,9 +17,36 @@ Os critérios de qualidade incluem:
 4-Concorrência: A concorrência de outros aplicativos de entrega de alimentos pode impactar a penetração no mercado.
 Em resumo, o aplicativo busca satisfazer a demanda crescente por conveniência e escolhas informadas no setor gastronômico, oferecendo uma solução de software que atenda aos critérios de qualidade e minimize os riscos associados ao desenvolvimento, à entrega e à operação.
 
-Especificação do caso de uso principal
+**Especificação do caso de uso principal**
+Atores: 
+- Cliente;
+- Sistema de gestão do restaurante.
 
+Pré-condições:
+- A instalação do aplicativo e o login do cliente;
+- conexão à internet;
+- disponibilidade do cardápio.
 
+Fluxo principal:
+- O cliente abre o aplicativo do restaurante em seu dispositivo móvel;
+- O cliente faz login em sua conta;
+- O cliente navega pelo cardápio do restaurante, vendo os itens disponíveis;
+- O cliente seleciona os itens que pedirá, especificando a quantidade de cada item;
+- O cliente adiciona os itens ao carrinho;
+- O cliente revisa o carrinho para garantir que todos os itens desejados estejam incluídos;
+- O cliente confirma o pedido, dando detalhes adicionais, se necessário;
+- O sistema do restaurante recebe o pedido e o confirma;
+- O cliente recebe uma confirmação do pedido no aplicativo, incluindo o tempo estimado de entrega.
+
+Fluxo alternativi:
+- Se o cliente não estiver satisfeito com o carrinho de compras, ele pode remover ou modificar itens antes de confirmar o pedido;
+- Se o restaurante não puder aceitar o pedido devido a problemas como falta de estoque ou horário de funcionamento, o cliente será informado e o pedido não será confirmado;
+- Se houver problemas de conexão durante o processo de pedido, o cliente receberá uma mensagem de erro e poderá tentar novamente mais tarde.
+
+Pós-condições:
+- Se o cliente estiver insatisfeito com o carrinho, ele pode remover ou modificar itens antes de confirmar o pedido;
+- Se o restaurante não puder aceitar o pedido devido a problemas como falta de estoque ou horário de funcionamento, o cliente será informado e o pedido não será confirmado;
+- Se houver problemas de conexão durante o processo de pedido, o cliente receberá uma mensagem de erro e poderá tentar novamente mais tarde.
 
 [Software de Gestão.pdf](https://github.com/guiifabri/GrupoJGD/files/12402369/Software.de.Gestao.pdf)
 
