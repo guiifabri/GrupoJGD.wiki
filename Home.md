@@ -9,12 +9,15 @@ Os critérios de qualidade incluem:
 3-Rapidez e Eficiência: Os pedidos devem ser processados de maneira eficiente, e os usuários devem receber atualizações precisas sobre o status de seus pedidos e entregas.
 4-Segurança dos Dados: As informações pessoais, detalhes de pagamento e histórico de pedidos dos usuários devem ser mantidos seguros.
  
-Avaliação de Riscos
+**Avaliação de Riscos**
 1-Não Entrega do Produto: Atrasos no desenvolvimento podem resultar em perda de oportunidades de mercado e insatisfação dos usuários.
 2-Falhas Técnicas: Problemas técnicos no aplicativo, como falhas de pagamento ou erros de processamento de pedidos, podem prejudicar a confiança dos usuários.
 3-Desenvolvimento Complexo: A complexidade do desenvolvimento pode levar a atrasos e custos adicionais.
 4-Concorrência: A concorrência de outros aplicativos de entrega de alimentos pode impactar a penetração no mercado.
 Em resumo, o aplicativo busca satisfazer a demanda crescente por conveniência e escolhas informadas no setor gastronômico, oferecendo uma solução de software que atenda aos critérios de qualidade e minimize os riscos associados ao desenvolvimento, à entrega e à operação.
+
+Especificação do caso de uso principal
+
 
 
 [Software de Gestão.pdf](https://github.com/guiifabri/GrupoJGD/files/12402369/Software.de.Gestao.pdf)
