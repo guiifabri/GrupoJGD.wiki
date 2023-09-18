@@ -53,7 +53,8 @@ Pós-condições:
 - Se houver problemas de conexão durante o processo de pedido, o cliente receberá uma mensagem de erro e poderá tentar novamente mais tarde.
 
 [Software de Gestão.pdf](https://github.com/guiifabri/GrupoJGD/files/12402369/Software.de.Gestao.pdf)
-[Diagrama de classe.pdf](https://github.com/guiifabri/GrupoJGD/files/12644085/Diagrama.de.classe.pdf)
+[tg3.pdf](https://github.com/guiifabri/GrupoJGD/files/12649629/tg3.pdf)
+
 
 Nome e TIA dos integrantes:
 Guilherme Fabri - 32220863
