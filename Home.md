@@ -54,8 +54,7 @@ Pós-condições:
 
 [Software de Gestão.pdf](https://github.com/guiifabri/GrupoJGD/files/12402369/Software.de.Gestao.pdf)
 
-[tg3.pdf](https://github.com/guiifabri/GrupoJGD/files/12649629/tg3.pdf)
-
+[tg3.pdf](https://github.com/guiifabri/GrupoJGD/files/12706732/tg3.pdf)
 
 Nome e TIA dos integrantes:
 Guilherme Fabri - 32220863
