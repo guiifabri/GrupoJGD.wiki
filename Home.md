@@ -58,6 +58,10 @@ Pós-condições:
 
 [tg4.pdf](https://github.com/guiifabri/GrupoJGD/files/13335980/tg4.pdf)
 
+[tg5.pdf](https://github.com/guiifabri/GrupoJGD/files/13339151/tg5.pdf)
+
+
+
 
 Nome e TIA dos integrantes:
 Guilherme Fabri - 32220863
