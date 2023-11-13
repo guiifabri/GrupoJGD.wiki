@@ -60,6 +60,7 @@ Pós-condições:
 
 [tg5.pdf](https://github.com/guiifabri/GrupoJGD/files/13339151/tg5.pdf)
 
+[tg6.pdf](https://github.com/guiifabri/GrupoJGD/files/13342795/tg6.pdf)
 
 
 
